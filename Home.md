@@ -1,5 +1,3 @@
-Voor meer info zie documentation.docx bestand
-
 Opdracht
 Het doel van de opdracht is het bouwen van een autonome auto die zo snel mogelijk een willekeurig circuit aflegt. Het circuit zal bestaan uit een zwarte mat met witte lijnen. Deze circuits zullen ook check points bevatten waarbij de auto bepaalde gegevens zal moeten versturen naar aan een server. Deze check point zullen RFID’s bevatten die ingelezen moeten kunnen worden door de auto. 
 We zijn bij deze opdracht volledig vrij om de auto naar onze hand te bouwen. Hierbij maken we gebruik van een arduino voor de besturing van de auto en een raspberry pi voor het contact tussen de server en de arduino. Het contact met de arduino zal plaats vinden via bluetooth en het contact met de server zal plaats vinden met behulp van ethernet of wifi.
@@ -48,5 +46,7 @@ We zouden bvb kunnen gebruik maken van 3 sensoren. Zowel van voor aan de auto al
 2)	We zouden ook gebruik kunnen maken van zowel een sensor aan de zijkant van de auto als aan de voorkant van de auto. De sensor aan de voorkant van de auto zou dan dienen voor het detecteren van aankomende lijnen. Op deze manier zouden bochten gedetecteerd kunnen worden. Deze manier is praktisch echter moeilijker realiseerbaar aangezien er een stippellijn plaats vind in het midden van de baan. Deze zou voor verwarring  bij de sensor kunnen zorgen. Om deze reden hebben we niet voor deze manier gekozen.
 
 3)	We zouden het circuit ook kunnen programmeren in het geheugen van de auto. Op deze manier weten we op voorhand wanneer er een bocht zou gaan aankomen. Dit gaan we echter niet doen. Op deze manier is het niet mogelijk om de auto te doen rijden op ongekende circuits.
+
+Voor meer info zie documentation.docx bestand
 
 
